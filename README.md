@@ -1,7 +1,7 @@
 # Daraz Digital Advertising Budget Optimizer
 
 **Course:** Big Data Analytics (Project 2)
-**Student:** Yumna Asad
+**Student:** Muhammad Hassan
 **Related work:** Project 1, Pakistani Social Media Content Detective: Daraz (https://github.com/YUMNAASAD/pakistan-brand-sentiment-daraz)
 
 ## 1. Business Question
@@ -123,6 +123,6 @@ The recommendation is stable. **Without the sentiment adjustment the split is id
 Python, Google Colab, pandas, NumPy, SciPy, PySpark, matplotlib
 
 ## 10. submitted by
-- Yumna Asad
-- f2024376191
+- Muhammad Hassan
+- f2023376343
 - Course: Big Data Analytics
