@@ -1,0 +1,5 @@
+records,Pandas,MapReduce,Spark,Fastest
+10000,0.02,0.04,0.82,Pandas
+100000,0.13,0.55,1.33,Pandas
+1000000,1.36,4.03,5.32,Pandas
+10000000,12.22,46.88,26.81,Pandas
